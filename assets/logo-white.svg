@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 163.01 70.54">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: TimesNewRomanPS-BoldItalicMT, 'Times New Roman';
+        font-style: italic;
+      }
+
+      .cls-1, .cls-2 {
+        font-weight: 700;
+      }
+
+      .cls-3 {
+        font-size: 12.44px;
+        letter-spacing: .02em;
+      }
+
+      .cls-3, .cls-4, .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        fill: #fcd404;
+      }
+
+      .cls-6 {
+        fill: #478ecc;
+      }
+
+      .cls-7 {
+        font-family: TimesNewRomanPSMT, 'Times New Roman';
+      }
+
+      .cls-8 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        font-family: Helvetica-Bold, Helvetica;
+        font-size: 25.03px;
+      }
+
+      .cls-9 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-10 {
+        fill: #84c442;
+      }
+
+      .cls-11 {
+        fill: #eb2627;
+      }
+
+      .cls-12 {
+        fill: #f37f20;
+      }
+    </style>
+  </defs>
+  <text class="cls-2" transform="translate(0 33.05)"><tspan class="cls-9" x="0" y="0">how2</tspan><tspan class="cls-8" x="61.97" y="0">newyork</tspan></text>
+  <text class="cls-3" transform="translate(63.74 66.73)"><tspan class="cls-1" x="0" y="0">Explore </tspan><tspan class="cls-7" x="45.89" y="0">Local.</tspan></text>
+  <g>
+    <g>
+      <path class="cls-4" d="M58.68,12.99v-3.24c0-3.65,3.01-6.63,6.7-6.63h32.79c3.69,0,6.7,2.97,6.7,6.63v3.24h3.17v-3.24c0-5.38-4.43-9.75-9.86-9.75h-32.79c-5.44,0-9.86,4.38-9.86,9.75v3.24h3.16Z"/>
+      <path class="cls-4" d="M104.87,35.86v5.75c0,3.65-3,6.62-6.7,6.62h-32.79c-3.69,0-6.7-2.97-6.7-6.62v-5.75h-3.16v5.75c0,5.38,4.42,9.75,9.86,9.75h32.79c5.44,0,9.86-4.38,9.86-9.75v-5.75h-3.17Z"/>
+    </g>
+    <g>
+      <rect class="cls-5" x="66.59" width="6.08" height="3.13"/>
+      <rect class="cls-12" x="72.66" width="6.08" height="3.13"/>
+      <rect class="cls-11" x="78.74" width="6.08" height="3.13"/>
+      <rect class="cls-6" x="90.89" width="6.08" height="3.13"/>
+      <rect class="cls-10" x="84.81" width="6.08" height="3.13"/>
+    </g>
+    <g>
+      <rect class="cls-5" x="66.59" y="48.24" width="6.08" height="3.13"/>
+      <rect class="cls-12" x="72.66" y="48.24" width="6.08" height="3.13"/>
+      <rect class="cls-11" x="78.74" y="48.24" width="6.08" height="3.13"/>
+      <rect class="cls-6" x="90.89" y="48.24" width="6.08" height="3.13"/>
+      <rect class="cls-10" x="84.81" y="48.24" width="6.08" height="3.13"/>
+    </g>
+  </g>
+</svg>
