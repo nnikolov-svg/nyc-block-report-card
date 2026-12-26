@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Block Report Card image</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@600;700;800;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0b5cad;--navy:#073f7a;--red:#d7263d;--ink:#121417;--muted:#4f5864;--good:#1e7a3c;--mid:#b86e00;--bad:#c01f33;--yellow:#fcd404;
+--head:'Libre Franklin',Arial,sans-serif;--body:'Lato',Arial,sans-serif}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:var(--body);color:var(--ink);background:#fff;overflow:hidden}
+.good{color:var(--good)}.mid{color:var(--mid)}.bad{color:var(--bad)}
+.bg-good{background:var(--good)}.bg-mid{background:#e08a00}.bg-bad{background:var(--bad)}
+/* story 1080x1350 */
+.story{width:1080px;height:1350px;display:flex;flex-direction:column}
+.story .head{background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff;padding:44px 60px 40px;position:relative}
+.story .brand{display:flex;justify-content:space-between;align-items:center;margin-bottom:34px}
+.story .brand img{height:84px}
+.story .tag{font:900 26px var(--head);letter-spacing:.08em;text-transform:uppercase;background:var(--red);padding:10px 18px;border-radius:6px}
+.story .addr{font:900 68px/1.05 var(--head);letter-spacing:-.02em;margin:0 0 12px}
+.story .where{font:700 32px var(--head);opacity:.92;margin:0}
+.story .ov{position:absolute;right:60px;bottom:40px;text-align:center;background:#fff;color:var(--navy);border-radius:18px;padding:14px 22px;min-width:180px}
+.story .ov b{font:900 72px/1 var(--head);display:block}.story .ov b small{font-size:32px}
+.story .ov span{font:800 20px var(--head);text-transform:uppercase;letter-spacing:.06em}
+.story .rows{flex:1;padding:18px 60px 10px;display:flex;flex-direction:column;justify-content:space-around}
+.row{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:24px;row-gap:8px;padding:14px 0;border-bottom:2px solid #e6e9ed}
+.row:last-child{border-bottom:0}
+.row h4{font:900 34px var(--head);text-transform:uppercase;letter-spacing:.05em;margin:0}
+.row .sc{font:900 58px/1 var(--head);grid-row:span 2;text-align:right}
+.row .sc small{font-size:28px;color:var(--muted)}
+.row .ln{font:700 27px/1.25 var(--body);color:#2b2f36;margin:0}
+.row.na .sc{font-size:34px;color:var(--muted)}
+.story .foot{background:var(--ink);color:#fff;padding:26px 60px 30px}
+.story .foot .src{font:400 26px/1.35 var(--body);color:#d5dae1;margin:0 0 10px}
+.story .foot .url{font:900 36px var(--head);color:var(--yellow);margin:0}
+/* og 1200x630 */
+.og{width:1200px;height:630px;display:grid;grid-template-columns:470px 1fr}
+.og .left{background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff;padding:36px 40px;display:flex;flex-direction:column}
+.og .left img{height:66px;align-self:flex-start}
+.og .tag{font:900 20px var(--head);letter-spacing:.08em;text-transform:uppercase;background:var(--red);padding:8px 14px;border-radius:5px;align-self:flex-start;margin:22px 0 18px}
+.og .addr{font:900 46px/1.07 var(--head);letter-spacing:-.02em;margin:0 0 10px}
+.og .where{font:700 24px var(--head);opacity:.92;margin:0}
+.og .ov{margin-top:auto;font:800 24px var(--head)}.og .ov b{font:900 64px var(--head);color:var(--yellow)}
+.og .right{padding:30px 34px 22px;display:flex;flex-direction:column}
+.og .tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex:1}
+.tile{border:2px solid #e3e7ec;border-radius:12px;padding:14px 18px;display:flex;flex-direction:column;justify-content:center}
+.tile h4{font:900 22px var(--head);text-transform:uppercase;letter-spacing:.05em;margin:0 0 4px}
+.tile .sc{font:900 54px/1 var(--head)}.tile .sc small{font-size:24px;color:var(--muted)}
+.tile.na .sc{font-size:30px;color:var(--muted)}
+.og .url{font:900 26px var(--head);color:var(--navy);margin:14px 0 0;text-align:right}
+</style>
+</head>
+<body><div id="c"></div>
+<script type="module" src="card.mjs"></script>
+</body>
+</html>

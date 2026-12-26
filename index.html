@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How's My Block? NYC Block Report Card | How2NewYork</title>
+<meta name="description" content="Type any New York City address and get a report card for the block: rat and noise complaints, reported crime, restaurant grades, trees and the nearest subway, scored against the rest of the borough with official NYC open data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="How2NewYork">
+<meta property="og:title" content="How's my block? The NYC Block Report Card">
+<meta property="og:description" content="Rats, noise, crime, restaurant grades, trees and subway access for any NYC address, from official open data.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>/* local preview chrome only; live uses the theme header/footer */
+body{margin:0;background:#f1f3f6;overflow-x:hidden}.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.topbar{background:#0b5cad;color:#fff}.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo img{height:46px;display:block}.toolname{font:800 15px 'Libre Franklin',sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.rule{height:5px;background:#073f7a;border-bottom:4px solid #d7263d}.foot{background:#1b222c;color:#d5dae1;padding:26px 0;font:16px Lato,sans-serif}.foot a{color:#fff}</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="logo" href="https://how2newyork.com/" aria-label="How2NewYork home"><img src="assets/logo-white.svg" alt="How2NewYork" width="120" height="52"></a>
+  <span class="toolname">Block Report Card</span>
+</div></header>
+<div class="rule"></div>
+
+<main class="blk" id="blk"><!--MARKUP--></main>
+
+<footer class="foot"><div class="wrap">
+  <p><strong>How2NewYork</strong> · Local news, guides and data for New York City</p>
+  <p><a href="https://how2newyork.com/">how2newyork.com</a> · <a href="https://how2newyork.com/nyc-transit/">Live subway status</a> · <a href="https://how2newyork.com/areas/">Neighborhoods</a></p>
+</div></footer>
+<script type="module" src="app.mjs?v=local"></script>
+</body>
+</html>

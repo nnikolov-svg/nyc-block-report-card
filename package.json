@@ -1,0 +1,15 @@
+{
+  "name": "nyc-block-report-card",
+  "version": "1.0.0",
+  "description": "Report card for any NYC address from official open data (311, NYPD, DOHMH, NYC Parks, MTA), scored against a random sample of the same borough. Runs entirely in the browser.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://how2newyork.com/block/",
+  "scripts": {
+    "start": "node serve.mjs",
+    "baseline": "node build_baseline.mjs --n 100 && node build_food_baseline.mjs"
+  },
+  "optionalDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

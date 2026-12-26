@@ -1,0 +1,58 @@
+  <section class="bhero">
+    <p class="kicker">NYC open data tool</p>
+    <h1>How's my block?</h1>
+    <p class="bdek">Type any New York City address. We pull the city's own records for the ~500 feet around it and score the block against the rest of the borough.</p>
+    <form id="f" class="search" autocomplete="off" role="search" action="">
+      <label for="q" class="sr-only">NYC address</label>
+      <div class="field">
+        <input id="q" name="a" type="text" inputmode="search" placeholder="e.g. 123 Bedford Ave, Brooklyn" aria-autocomplete="list" aria-controls="sug">
+        <ul id="sug" class="sug" role="listbox" hidden></ul>
+      </div>
+      <button type="submit">Get the report</button>
+    </form>
+    <p class="try">Try: <a href="?a=123%20Bedford%20Ave%2C%20Brooklyn">123 Bedford Ave</a> · <a href="?a=350%205th%20Ave%2C%20Manhattan">350 Fifth Ave</a> · <a href="?a=2500%20Grand%20Concourse%2C%20Bronx">2500 Grand Concourse</a></p>
+  </section>
+
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <div id="notice" class="notice" aria-live="polite" hidden></div>
+
+  <section id="report" class="report" hidden>
+    <div class="rhead">
+      <div>
+        <p class="kicker" id="r-where"></p>
+        <h2 id="r-addr"></h2>
+        <p class="bmeta" id="r-meta"></p>
+      </div>
+      <div class="overall" id="r-overall"></div>
+    </div>
+    <p class="ctx" id="r-ctx" hidden></p>
+    <div class="grid" id="r-cats"></div>
+
+    <div class="bshare">
+      <h3>Share your block</h3>
+      <div class="btns">
+        <button type="button" id="copy">Copy link</button>
+        <a id="sh-x" target="_blank" rel="noopener">Post on X</a>
+        <a id="sh-fb" target="_blank" rel="noopener">Facebook</a>
+        <a id="sh-rd" target="_blank" rel="noopener">Reddit</a>
+      </div>
+    </div>
+
+    <div class="details" id="r-details"></div>
+
+    <section class="method">
+      <h3>How we score it</h3>
+      <p id="m-text"></p>
+      <h3>Data and sources</h3>
+      <ul id="m-sources"></ul>
+      <p class="fine">All figures are counted by our code straight from the official datasets when you load this page. Complaints show what people reported, not everything that happened. "Not available" means the source did not answer or had too little data; we never estimate a missing number.</p>
+    </section>
+  </section>
+
+  <section class="about">
+    <h2>What the Block Report Card measures</h2>
+    <p>For any address in the five boroughs we count six things inside a 150-meter (about 500-foot) circle: rat and mouse complaints and noise complaints made to 311 over the last year, crimes reported to the NYPD this year, the latest health-inspection letter grade of every nearby restaurant, living street trees in the NYC Parks inventory, and the straight-line distance to the nearest subway station.</p>
+    <p>Each count is compared with 100 random locations in the same borough, measured the same way over the same dates, so a score of 8 out of 10 means the block does better than most of the borough on that measure. Busy commercial streets draw crowds, and more people means more complaints and more crime reports; the page says so when it applies, and the score stays as the data has it.</p>
+    <h2>Where the data comes from</h2>
+    <p>Everything comes from NYC Open Data and the MTA: 311 Service Requests, NYPD Complaint Data, DOHMH Restaurant Inspection Results, the NYC Parks Forestry tree inventory and MTA Subway Stations. The address lookup uses NYC Planning's GeoSearch. Nothing is estimated: if a source does not answer, the category shows "n/a".</p>
+  </section>
