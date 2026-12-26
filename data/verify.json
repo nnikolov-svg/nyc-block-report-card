@@ -1,0 +1,148 @@
+{
+ "at": "2026-11-23T22:02:42.889Z",
+ "windows": {
+  "s311": {
+   "start": "2025-11-22",
+   "end": "2026-11-22"
+  },
+  "nypd": {
+   "start": "2026-01-01",
+   "end": "2026-10-01"
+  },
+  "food": {
+   "asOf": "2026-11-19"
+  }
+ },
+ "results": [
+  {
+   "address": "350 5th Ave, Manhattan",
+   "label": "350 5 AVENUE",
+   "lat": 40.748441,
+   "lon": -73.985656,
+   "rats": {
+    "tool": 4,
+    "direct": 4
+   },
+   "noise": {
+    "tool": 161,
+    "direct": 161
+   },
+   "crime": {
+    "tool": 367,
+    "direct": 367
+   },
+   "trees": {
+    "tool": 27,
+    "direct": 27
+   },
+   "restaurantsA": {
+    "tool": "92/104",
+    "direct": "92/104"
+   }
+  },
+  {
+   "address": "123 Bedford Ave, Brooklyn",
+   "label": "123 BEDFORD AVENUE",
+   "lat": 40.719532,
+   "lon": -73.955616,
+   "rats": {
+    "tool": 11,
+    "direct": 11
+   },
+   "noise": {
+    "tool": 413,
+    "direct": 413
+   },
+   "crime": {
+    "tool": 51,
+    "direct": 51
+   },
+   "trees": {
+    "tool": 166,
+    "direct": 167
+   },
+   "restaurantsA": {
+    "tool": "17/19",
+    "direct": "17/19"
+   }
+  },
+  {
+   "address": "2500 Grand Concourse, Bronx",
+   "label": "2500 GRAND CONCOURSE",
+   "lat": 40.862705,
+   "lon": -73.896371,
+   "rats": {
+    "tool": 1,
+    "direct": 1
+   },
+   "noise": {
+    "tool": 377,
+    "direct": 377
+   },
+   "crime": {
+    "tool": 529,
+    "direct": 529
+   },
+   "trees": {
+    "tool": 70,
+    "direct": 70
+   },
+   "restaurantsA": {
+    "tool": "8/8",
+    "direct": "8/8"
+   }
+  },
+  {
+   "address": "1 Richmond Terrace, Staten Island",
+   "label": "1 RICHMOND TERRACE",
+   "lat": 40.64396,
+   "lon": -74.073396,
+   "rats": {
+    "tool": 0,
+    "direct": 0
+   },
+   "noise": {
+    "tool": 12,
+    "direct": 12
+   },
+   "crime": {
+    "tool": 117,
+    "direct": 117
+   },
+   "trees": {
+    "tool": 0,
+    "direct": 0
+   },
+   "restaurantsA": {
+    "tool": "5/7",
+    "direct": "5/7"
+   }
+  },
+  {
+   "address": "37-02 82nd St, Queens",
+   "label": "37-02 82 STREET",
+   "lat": 40.749481,
+   "lon": -73.884556,
+   "rats": {
+    "tool": 1,
+    "direct": 1
+   },
+   "noise": {
+    "tool": 554,
+    "direct": 554
+   },
+   "crime": {
+    "tool": 259,
+    "direct": 259
+   },
+   "trees": {
+    "tool": 143,
+    "direct": 144
+   },
+   "restaurantsA": {
+    "tool": "24/24",
+    "direct": "24/24"
+   }
+  }
+ ]
+}
